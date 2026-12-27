@@ -8,6 +8,8 @@
 
 <p align="center"><img src="media/storyboard.jpg" width="800" alt="Ten frames of the example video"></p>
 
+The storyboard reads from left to right, top row first. The background locks together, the two halves of the head fly in from opposite sides, and the features land on them. She waves and closes one eye. In the second row the halves slip apart, and when they meet again hot and cold have changed places. The letter cards turn over for the signature.
+
 ## Install
 
 ```bash
