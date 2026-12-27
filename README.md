@@ -24,6 +24,17 @@ Or copy `skills/cubism/` into your agent's skills folder. In the Claude app, zip
 
 More prompts, and a step-by-step guide, in the [mini manual](skills/cubism/MANUAL.md).
 
+## How a picture is built
+
+<p align="center"><img src="media/build-up.jpg" width="700" alt="A cat's head in six numbered steps, from two line drawings to a painted cubist head that slips apart"></p>
+
+1. Draw the subject twice: from the side (red) and from the front (blue).
+2. Keep one half of each. They share the zigzag down the middle.
+3. Paint the halves in two temperatures, one hot and one cold.
+4. Cut each half into tones with straight wedges.
+5. Add the features with swelling brush lines. The eyes do not match.
+6. Animate whole halves and planes: they slip, they never bend.
+
 ## What it does
 
 - **Two views at once.** It redraws your subject from the front and from the side, and joins the halves. It does not chop up a finished picture.
