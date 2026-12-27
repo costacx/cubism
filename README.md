@@ -1,0 +1,58 @@
+# Cubism
+
+**A cubist animation skill for AI agents.** Faces seen from the front and in profile at once, bold colour planes and thick brush lines. All in code: no image generator, no filter, no footage.
+
+<p align="center"><img src="media/demo.webp" width="300" alt="A cubist face builds itself plane by plane, blinks one eye at a time, comes apart and changes colour"></p>
+
+<p align="center"><a href="media/demo.mp4">Watch the full video with sound</a></p>
+
+<p align="center"><img src="media/storyboard.jpg" width="800" alt="Ten frames of the example video"></p>
+
+## Install
+
+```bash
+npx skills add costacx/cubism
+```
+
+Or copy `skills/cubism/` into your agent's skills folder. In the Claude app, zip that folder and upload it as a skill.
+
+## Ask for it
+
+> Use the cubism skill. Make a vertical 8-second video of an old sailor with a pipe. Left half in profile, right half from the front, one blue eye and one yellow. The planes fly in and build the face, he winks, and the smoke curls. Warm background.
+
+> Use the cubism skill. Animate my logo in cubist style: each letter arrives on its own painted card, cut in two halves that slip and lock together. 5 seconds, 1920x1080.
+
+More prompts, and a step-by-step guide, in the [mini manual](skills/cubism/MANUAL.md).
+
+## What it does
+
+- **Two views at once.** It redraws your subject from the front and from the side, and joins the halves. It does not chop up a finished picture.
+- **Painted planes.** Each one has its own brush strokes, tones and thick outline, and the paint sticks to it while it moves.
+- **Lines that swell**, thin at the tips and fat in the middle.
+- **Motion by planes.** They slide, snap, slip apart and swap colours, at 12 pictures a second.
+- **Lettering on cut cards**, one per letter.
+- **MP4 export** in any size, with simple synthesised sounds.
+
+## Frames
+
+| | | |
+|---|---|---|
+| ![The face halfway through assembling](media/frame-1.jpg) | ![The finished face winking](media/frame-2.jpg) | ![The two halves slipping apart](media/frame-3.jpg) |
+
+## Try it without an agent
+
+You need Python, Chrome and ffmpeg.
+
+```bash
+pip install -r skills/cubism/scripts/requirements.txt
+python3 skills/cubism/scripts/capture.py skills/cubism/assets sheet   # contact sheet
+python3 skills/cubism/scripts/capture.py skills/cubism/assets video   # 1080x1920 MP4
+```
+
+To play it live, run `python3 -m http.server -d skills/cubism/assets` and open `http://localhost:8000`.
+
+## Credits
+
+Made by Ricardo Xalma, [CostaCX](https://costacx.com). See also [claymation](https://github.com/costacx/claymation).
+
+MIT licensed. See [NOTICE](NOTICE.md) for the fonts and the CostaCX brand.
