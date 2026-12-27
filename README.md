@@ -52,6 +52,20 @@ More prompts, and a step-by-step guide, in the [mini manual](skills/cubism/MANUA
 |---|---|---|
 | ![The face halfway through assembling](media/frame-1.jpg) | ![The finished face winking](media/frame-2.jpg) | ![The two halves slipping apart](media/frame-3.jpg) |
 
+## Second example: Tempo
+
+<p align="center"><img src="media/still-life.webp" width="300" alt="A cubist still life: a guitar, a bottle, a glass and a pear unfold on a table, move on the beat and change colour when night falls"></p>
+
+<p align="center"><a href="media/still-life.mp4">Watch the full video with sound</a></p>
+
+The same brushes, another way to move. Nothing slides in: each object opens like a card, hops on the beat, and turns over when the sun in the window becomes a moon. The guitar shows its front on the left and its ribs on the right.
+
+| | | |
+|---|---|---|
+| ![The still life by day, just after a strum](media/still-life-frame-1.jpg) | ![The guitar turning while day becomes night](media/still-life-frame-2.jpg) | ![The same table at night, in hot colours](media/still-life-frame-3.jpg) |
+
+All ten moments are in its [storyboard](media/still-life-storyboard.jpg), and the code is in [`still-life.js`](skills/cubism/assets/still-life.js).
+
 ## Try it without an agent
 
 You need Python, Chrome and ffmpeg.
