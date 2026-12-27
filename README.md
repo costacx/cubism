@@ -62,6 +62,8 @@ python3 skills/cubism/scripts/capture.py skills/cubism/assets sheet   # contact 
 python3 skills/cubism/scripts/capture.py skills/cubism/assets video   # 1080x1920 MP4
 ```
 
+For the second example, a still life that plays the guitar, add `--page still-life.html` to either command.
+
 To play it live, run `python3 -m http.server -d skills/cubism/assets` and open `http://localhost:8000`.
 
 ## Credits
