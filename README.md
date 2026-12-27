@@ -24,7 +24,7 @@ Or copy `skills/cubism/` into your agent's skills folder. In the Claude app, zip
 
 > Use the cubism skill. Animate my logo in cubist style: each letter arrives on its own painted card, cut in two halves that slip and lock together. 5 seconds, 1920x1080.
 
-More prompts, and a step-by-step guide, in the [mini manual](skills/cubism/MANUAL.md).
+More prompts, and a step-by-step guide, in the [mini manual](skills/cubism/MANUAL.md). Proportions, colours and line widths are in the [style reference](skills/cubism/references/style.md).
 
 ## How a picture is built
 
