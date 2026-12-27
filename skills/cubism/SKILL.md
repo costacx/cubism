@@ -14,7 +14,7 @@ metadata:
 
 # Cubism
 
-A cubist picture is not a normal picture broken into triangles. It is **drawn again**: the same face from two sides, taken apart and put back together. This skill gives you the brushes (`assets/cubist.js`), a stop-motion clock (`assets/stage.js`) and a finished example (`assets/scene.js`).
+A cubist picture is not a normal picture broken into triangles. It is **drawn again**: the same face from two sides, taken apart and put back together. This skill gives you the brushes (`assets/cubist.js`), a stop-motion clock (`assets/stage.js`) and a finished example (`assets/scene.js`). A second one, `assets/still-life.js`, has objects instead of a face, and moves on a beat: start from it for products, still lifes and music.
 
 Answer, and write the lettering, in the user's language.
 
