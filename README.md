@@ -80,6 +80,17 @@ For the second example, a still life that plays the guitar, add `--page still-li
 
 To play it live, run `python3 -m http.server -d skills/cubism/assets` and open `http://localhost:8000`.
 
+## More animation skills
+
+| Skill | Look |
+|---|---|
+| [claymation](https://github.com/costacx/claymation) | plasticine sculpted by hand, fingerprints included |
+| [linocut](https://github.com/costacx/linocut) | black ink and carved white lines |
+| [pixel-art](https://github.com/costacx/pixel-art) | a true 180x320 grid, dithering and sprites |
+| [needle-felting](https://github.com/costacx/needle-felting) | soft wool, fuzzy edges and felt leaves |
+
+They install the same way: `npx skills add costacx/<name>`.
+
 ## Credits
 
 Made by Ricardo Xalma, [CostaCX](https://costacx.com). See also [claymation](https://github.com/costacx/claymation).
